@@ -1,13 +1,3 @@
-<p align="center">
-  <img src="assets/banner.png" alt="Matheus Mesquita, Graphics Programmer" width="100%">
-</p>
-
-<p align="center">
-  <a href="https://414-project.com"><img src="https://img.shields.io/badge/414--project.com-e8213f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="mailto:414labs@414-project.com"><img src="https://img.shields.io/badge/414labs@414--project.com-1a1a22?style=for-the-badge&logo=maildotru&logoColor=white" alt="E-mail"></a>
-  <a href="https://discord.gg/shadersmods"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-</p>
-
 ## About me
 
 I'm a 23-year-old graphics programmer from Brazil 🇧🇷. I write real-time rendering code: shaders, render passes and the C++ plumbing that hooks them into a running game.
